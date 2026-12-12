@@ -86,6 +86,7 @@ func getOptimalDefaultCipherSuites() []uint16 {
 // https://golang.org/pkg/crypto/tls/#CurveID
 var SupportedCurves = map[string]tls.CurveID{
 	"x25519mlkem768": tls.X25519MLKEM768,
+	"mlkem1024":      tls.MLKEM1024,
 	"x25519":         tls.X25519,
 	"secp256r1":      tls.CurveP256,
 	"secp384r1":      tls.CurveP384,
